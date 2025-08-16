@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Daily Task Manager</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+
+<body>
+  <div class="container">
+    <h1>Daily Task Manager</h1>
+
+    <form id="taskForm">
+      <input type="text" id="taskName" placeholder="Task name" required />
+      <select id="taskCategory" required>
+        <option value="" disabled selected>Choose category</option>
+        <option value="Work">Work</option>
+        <option value="Personal">Personal</option>
+        <option value="Shopping">Shopping</option>
+      </select>
+      <input type="date" id="taskDueDate" required />
+      <button type="submit">Add Task</button>
+    </form>
+
+    <div class="filters">
+      <button class="filter-btn active" data-category="all">All</button>
+      <button class="filter-btn" data-category="Work">Work</button>
+      <button class="filter-btn" data-category="Personal">Personal</button>
+      <button class="filter-btn" data-category="Shopping">Shopping</button>
+    </div>
+
+    <h2>Tasks</h2>
+    <div id="taskList"></div>
+
+    <h2>Completed Tasks</h2>
+    <div id="completedTasks"></div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+
+</html>
